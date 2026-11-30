@@ -1,2 +1,9 @@
-[build]
-functions = "functions"
+[[headers]]
+  for = "/kauai/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/kauai"
+  [headers.values]
+    X-Robots-Tag = "noindex"
