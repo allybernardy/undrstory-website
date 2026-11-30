@@ -1,0 +1,4 @@
+/book      https://calendly.com/ally-undrstory/intro  301!
+/book/*    https://calendly.com/ally-undrstory/intro  301!
+/success   /                                          301!
+/success/* /                                          301!
